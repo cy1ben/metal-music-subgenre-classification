@@ -1,6 +1,6 @@
 # Metal Music Subgenre Classification
 
-A CS 441 audio classification project that predicts one of ten subgenres from a complete track. It compares MFCC baselines with convolutional models trained on log-Mel spectrograms. The final temporal CNN ensemble reached **57.00% song accuracy** and **50.29% accuracy on unseen bands** on the cleaned 500-song test set.
+A audio classification project that predicts one of ten subgenres from a complete track. It compares MFCC baselines with convolutional models trained on log-Mel spectrograms. The final temporal CNN ensemble reached **57.00% song accuracy** and **50.29% accuracy on unseen bands** on the cleaned 500-song test set.
 
 ## Results
 
