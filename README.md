@@ -33,7 +33,7 @@ The bundled checkpoint contains three temporal CNNs, their class mapping, and th
 
 The cleaned corpus contains 2,000 training songs and 500 test songs, all from independently curated playlists. Each genre has 200 training tracks, 15 same-band test tracks, and 35 unseen-band test tracks. The same-band cohort holds out songs. The unseen-band cohort holds out both songs and bands. CNN model selection used five artist-disjoint folds drawn from the training set.
 
-The [data card](docs/dataset-card.pdf) describes provenance, split design, and limitations. [Track metadata](data/metadata.csv) lists song IDs, labels, project-relative paths, and split assignments. Original recordings, generated arrays, and historical weights are kept outside the Git repository. The checked-in metadata alone cannot regenerate the audio features.
+The [data directory](data/README.md) links to the 2,500 original MP3s and includes track metadata, clip manifests, split assignments, and download checksums. The [data card](docs/dataset-card.pdf) describes provenance, split design, and limitations. Use the archived recordings and the documented preprocessing settings to regenerate the audio features.
 
 ```powershell
 .\.venv\Scripts\python.exe src/genre_accuracy.py --cohort unseen_band
